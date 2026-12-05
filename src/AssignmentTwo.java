@@ -18,7 +18,7 @@ import java.util.concurrent.TimeUnit;
  *     <li>Name: Max</li>
  *     <li>SCU account: 25259298</li>
  *     <li>GitHub repository link: https://github.com/Max-25259298/A2-25259298</li>
- *     <li>Demonstration video link (SCU OneDrive share): [to be added]</li>
+ *     <li>Demonstration video link (SCU OneDrive share): https://scuonline-my.sharepoint.com/:v:/g/personal/c_wang_52_student_scu_edu_au/IQAdnjWGH_mTSLiJ9YwCLuv1ARQijp05HLoXaiuTXjavmkc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=W4hjqe</li>
  * </ul>
  *
  * <p>GenAI declaration: I acknowledge that I have used Generative AI tools

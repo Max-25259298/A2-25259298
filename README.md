@@ -57,5 +57,5 @@ Or open the folder in VS Code with the Java extension pack and run
 - [x] Java project with all source files (`src/`)
 - [x] GitHub repository: https://github.com/Max-25259298/A2-25259298
 - [ ] WakaTime report / screenshots attached as `A2-25259298-WakaTime.png/jpg/pdf`
-- [ ] Short demonstration video link (SCU OneDrive share) added to the comments
+- [x] Short demonstration video link: https://scuonline-my.sharepoint.com/:v:/g/personal/c_wang_52_student_scu_edu_au/IQAdnjWGH_mTSLiJ9YwCLuv1ARQijp05HLoXaiuTXjavmkc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=W4hjqe
 - [ ] GenAI declaration statement included in the submission comments
